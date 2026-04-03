@@ -1,0 +1,6 @@
+openai-whisper
+ffmpeg-python
+deep-translator
+pysrt
+moviepy
+

@@ -1,0 +1,2 @@
+根据python+ffmpeg实现一个根据传入视频（视频路径：video-tranform/datas/source.mp4）拆解字幕，识别语言，并进行翻译，然后合并成一个视频的工具。
+
